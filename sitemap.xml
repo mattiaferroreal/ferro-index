@@ -3,14 +3,14 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://index.mattiaferro.com/</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://index.mattiaferro.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://index.mattiaferro.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://index.mattiaferro.com/"/>
   </url>
   <url>
     <loc>https://index.mattiaferro.com/en/</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://index.mattiaferro.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://index.mattiaferro.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://index.mattiaferro.com/"/>
@@ -45,16 +45,30 @@
   </url>
   <url>
     <loc>https://index.mattiaferro.com/stampa/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://index.mattiaferro.com/stampa/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://index.mattiaferro.com/en/press/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://index.mattiaferro.com/stampa/"/>
   </url>
   <url>
     <loc>https://index.mattiaferro.com/en/press/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://index.mattiaferro.com/stampa/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://index.mattiaferro.com/en/press/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://index.mattiaferro.com/stampa/"/>
+  </url>
+  <url>
+    <loc>https://index.mattiaferro.com/fatti/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://index.mattiaferro.com/fatti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://index.mattiaferro.com/en/facts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://index.mattiaferro.com/fatti/"/>
+  </url>
+  <url>
+    <loc>https://index.mattiaferro.com/en/facts/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://index.mattiaferro.com/fatti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://index.mattiaferro.com/en/facts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://index.mattiaferro.com/fatti/"/>
   </url>
 </urlset>
